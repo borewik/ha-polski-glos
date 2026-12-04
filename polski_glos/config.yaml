@@ -4,9 +4,9 @@ slug: "polski_glos"
 description: >-
   Lokalny polski serwer głosowy Wyoming (2-w-1): szybki TTS oparty o model
   Wilga (ONNX) oraz przygotowana architektura pod lokalne STT (wkrótce w v0.2).
-url: "https://github.com/<TWOJ_NICK_GITHUB>/ha-polski-glos"
+url: "https://github.com/borewik/ha-polski-glos"
 # Odkomentuj poniższą linię przed publikacją gotowych obrazów w GHCR:
-# image: "ghcr.io/<TWOJ_NICK_GITHUB>/ha-polski-glos-{arch}"
+# image: "ghcr.io/borewik/ha-polski-glos-{arch}"
 arch:
   - amd64
   - aarch64

@@ -4,5 +4,5 @@ build_from:
 labels:
   org.opencontainers.image.title: "Polski Głos (Wyoming TTS/STT)"
   org.opencontainers.image.description: "Lokalny serwer Wyoming TTS (Wilga) i przyszły STT dla Home Assistant"
-  org.opencontainers.image.source: "https://github.com/<TWOJ_NICK_GITHUB>/ha-polski-glos"
+  org.opencontainers.image.source: "https://github.com/borewik/ha-polski-glos"
   org.opencontainers.image.licenses: "CC-BY-NC-4.0"
