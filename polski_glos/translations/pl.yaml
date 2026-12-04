@@ -1,0 +1,49 @@
+configuration:
+  enable_tts:
+    name: Włącz syntezę mowy (TTS)
+    description: >-
+      Uruchamia lokalny silnik syntezy mowy Wilga (ONNX) i udostępnia głosy
+      przez protokół Wyoming w Home Assistant.
+  tts_voice:
+    name: Domyślny głos TTS
+    description: >-
+      Domyślny głos używany przez Wilga TTS, gdy Home Assistant lub automatyzacja
+      nie wskaże innego głosu. Głosy polskie: dorota, marta, zosia, nela,
+      tomasz, kuba, jerzy. Głosy angielskie: emma, james, henry.
+  tts_language:
+    name: Język modelu TTS
+    description: >-
+      Wybiera model językowy Wilga ładowany przy starcie dodatku (pl dla języka
+      polskiego lub en dla języka angielskiego).
+  tts_speed:
+    name: Prędkość mowy (TTS)
+    description: >-
+      Mnożnik tempa mowy w zakresie 0.5–2.0 (domyślnie 1.0; większa wartość
+      oznacza szybszą wymowę).
+  tts_pitch_shift:
+    name: Przesunięcie tonu głosu (pitch shift)
+    description: >-
+      Przesunięcie bazowej wysokości głosu w skali log F0 (domyślnie 0.0;
+      wartość 0.058 odpowiada w przybliżeniu jednemu półtonowi).
+  tts_pitch_range:
+    name: Zakres intonacji (pitch range)
+    description: >-
+      Skaluje dynamikę i zróżnicowanie wysokości głosu w zakresie 0.2–2.0
+      (domyślnie 1.0).
+  tts_sentence_gap:
+    name: Pauza między zdaniami (s)
+    description: >-
+      Czas ciszy w sekundach wstawiany pomiędzy kolejnymi zdaniami w dłuższych
+      wypowiedziach (zakres 0.0–2.0, domyślnie 0.0).
+  enable_stt:
+    name: Włącz rozpoznawanie mowy (STT)
+    description: >-
+      Rozpoznawanie mowy STT (w przygotowaniu – wersja 0.2). Włączenie tej
+      opcji w wersji 0.1.0 zaloguje informację o planowanej funkcji bez
+      zakłócania działania TTS.
+  debug_logging:
+    name: Logowanie debugowania
+    description: >-
+      Włącza szczegółowe logi diagnostyczne serwera Wyoming oraz czasów syntezy.
+network:
+  10200/tcp: Port serwera protokołu Wyoming (TTS/STT)

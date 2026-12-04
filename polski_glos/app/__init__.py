@@ -1,0 +1,3 @@
+"""Polski Głos (Wyoming TTS/STT) add-on package."""
+
+__version__ = "0.1.0"

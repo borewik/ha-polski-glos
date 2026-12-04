@@ -1,0 +1,44 @@
+configuration:
+  enable_tts:
+    name: Enable Text-to-Speech (TTS)
+    description: >-
+      Enables the local Wilga ONNX text-to-speech engine and exposes voices
+      over the Wyoming protocol to Home Assistant.
+  tts_voice:
+    name: Default TTS voice
+    description: >-
+      Default Wilga voice used when Home Assistant does not specify a voice.
+      Polish voices: dorota, marta, zosia, nela, tomasz, kuba, jerzy.
+      English voices: emma, james, henry.
+  tts_language:
+    name: TTS model language
+    description: >-
+      Wilga language model loaded on startup (pl for Polish, en for English).
+  tts_speed:
+    name: Speech speed
+    description: >-
+      Speech rate multiplier in range 0.5-2.0 (default 1.0; higher is faster).
+  tts_pitch_shift:
+    name: Pitch shift
+    description: >-
+      Log-F0 pitch shift offset (default 0.0; 0.058 is roughly one semitone).
+  tts_pitch_range:
+    name: Pitch range
+    description: >-
+      Scales pitch variation/intonation in range 0.2-2.0 (default 1.0).
+  tts_sentence_gap:
+    name: Sentence gap (s)
+    description: >-
+      Silence duration in seconds inserted between sentences (range 0.0-2.0,
+      default 0.0).
+  enable_stt:
+    name: Enable Speech-to-Text (STT)
+    description: >-
+      Speech-to-Text (coming soon in v0.2). Enabling this in v0.1.0 logs a
+      status notice safely without affecting TTS operation.
+  debug_logging:
+    name: Debug logging
+    description: >-
+      Enables verbose diagnostic logs for the Wyoming server and synthesis timing.
+network:
+  10200/tcp: Wyoming protocol server port (TTS/STT)

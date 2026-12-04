@@ -1,0 +1,43 @@
+name: "Polski Głos (Wyoming TTS/STT)"
+version: "0.1.0"
+slug: "polski_glos"
+description: >-
+  Lokalny polski serwer głosowy Wyoming (2-w-1): szybki TTS oparty o model
+  Wilga (ONNX) oraz przygotowana architektura pod lokalne STT (wkrótce w v0.2).
+url: "https://github.com/<TWOJ_NICK_GITHUB>/ha-polski-glos"
+# Odkomentuj poniższą linię przed publikacją gotowych obrazów w GHCR:
+# image: "ghcr.io/<TWOJ_NICK_GITHUB>/ha-polski-glos-{arch}"
+arch:
+  - amd64
+  - aarch64
+init: false
+startup: application
+boot: auto
+discovery:
+  - wyoming
+ports:
+  10200/tcp: null
+ports_description:
+  10200/tcp: "Port serwera protokołu Wyoming (TTS/STT)"
+backup_exclude:
+  - "cache/*"
+options:
+  enable_tts: true
+  tts_voice: "dorota"
+  tts_language: "pl"
+  tts_speed: 1.0
+  tts_pitch_shift: 0.0
+  tts_pitch_range: 1.0
+  tts_sentence_gap: 0.0
+  enable_stt: false
+  debug_logging: false
+schema:
+  enable_tts: bool
+  tts_voice: "list(dorota|marta|zosia|nela|tomasz|kuba|jerzy|emma|james|henry)"
+  tts_language: "list(pl|en)"
+  tts_speed: "float(0.5,2.0)"
+  tts_pitch_shift: "float(-1.0,1.0)"
+  tts_pitch_range: "float(0.2,2.0)"
+  tts_sentence_gap: "float(0.0,2.0)"
+  enable_stt: bool
+  debug_logging: bool
